@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "solutions": "Solutions",
+    "portfolio": "Portfolio",
+    "process": "Process",
+    "faq": "FAQ",
+    "contacts": "Contacts",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "AI AUTOMATION LEADERS 2026",
+    "title": "Intelligence",
+    "titleHighlight": "that builds",
+    "titleEnd": "your business.",
+    "description": "Our mission is to automate businesses and implement digital solutions that reduce routine and provide strategic advantage. Already 50+ companies have trusted us with developing their future.",
+    "ctaPrimary": "Start Project",
+    "ctaSecondary": "View Works",
+    "statsGrowth": "Efficiency Growth"
+  },
+  "stats": {
+    "title": "Why Choose NoStack?",
+    "quote": "We don't just write code, we create a digital brain for your company, freeing up human resources for creativity.",
+    "projects": "Projects Delivered",
+    "timeSavings": "Time Savings",
+    "support": "AI Support",
+    "hallucinations": "Hallucinations (RAG)"
+  },
+  "services": {
+    "aiTitle": "AI Assistants",
+    "aiDesc": "Development and implementation of AI assistants for process automation. We create custom intelligent assistants for automating communication, employee training, and customer support based on your data.",
+    "aiFeatures": {
+      "docAnalysis": "Document Analysis",
+      "crmIntegration": "CRM Integration",
+      "businessAutomation": "AI Business Automation",
+      "crmErp": "CRM/ERP System Implementation"
+    },
+    "telegramTitle": "Telegram Bots",
+    "telegramDesc": "Bots for customer support, order automation, and notifications. Development of complex ecosystems within Telegram: from Mini Apps (TWA) for sales to logistics bots and task management.",
+    "telegramFeatures": {
+      "miniApps": "Mini Apps (TWA)",
+      "bots": "Automation Bots",
+      "payments": "Payment Processing",
+      "accounts": "Personal Accounts",
+      "integration": "External System Integration"
+    },
+    "webTitle": "Web Platforms",
+    "webDesc": "Modern web and mobile applications turnkey with a focus on results. We design and launch adaptive web services with modern design, ready for scaling and loads.",
+    "webFeatures": {
+      "landing": "Landing Pages",
+      "businessCard": "Business Card Website",
+      "multiPage": "Multi-page Websites",
+      "dashboards": "Dashboards",
+      "saas": "SaaS Solutions"
+    },
+    "mobileTitle": "Mobile Applications",
+    "mobileDesc": "Development of native and cross-platform mobile applications for iOS and Android. We create games and business applications with modern design and high performance.",
+    "mobileFeatures": {
+      "ios": "iOS Applications",
+      "android": "Android Applications",
+      "games": "Mobile Games",
+      "crossPlatform": "Cross-platform Development",
+      "publishing": "Publishing to App Store and Google Play"
+    }
+  },
+  "portfolio": {
+    "title": "Our Portfolio",
+    "aiAgent": "AI Agent",
+    "aiProjectTitle": "EdTech Assistant",
+    "aiProjectDesc": "Automation of student responses based on 500+ hours of video lectures.",
+    "telegramTWA": "Telegram TWA",
+    "telegramProjectTitle": "Booking System",
+    "telegramProjectDesc": "Full booking service within Telegram for a beauty salon network.",
+    "enterpriseWeb": "Enterprise Web",
+    "webProjectTitle": "Mubert — AI-generated music",
+    "webProjectDesc": "An intelligent platform for generating background music in real time using artificial intelligence"
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "subtitle": "Over 50 companies have already trusted us with automating their business processes",
+    "testimonial1": {
+      "name": "Alexander Petrov",
+      "role": "CEO, TechStart",
+      "content": "NoStack fully automated our business processes. Time savings exceeded 60%, and work quality increased significantly. A team of the highest level professionals!"
+    },
+    "testimonial2": {
+      "name": "Maria Ivanova",
+      "role": "Development Director, EdTech Solutions",
+      "content": "The AI assistant developed by NoStack exceeded all expectations. Our students receive instant responses 24/7. Implementation was quick and painless."
+    },
+    "testimonial3": {
+      "name": "Dmitry Sidorov",
+      "role": "Founder, BeautyNetwork",
+      "content": "The Telegram Mini App for booking changed our business. Clients are delighted with the convenience, and we are with the automation. The number of bookings increased by 200%!"
+    },
+    "testimonial4": {
+      "name": "Elena Kozlova",
+      "role": "CTO, FinanceFlow",
+      "content": "The web platform created by NoStack works perfectly. Modern design, fast loading, excellent scalability. I recommend it to everyone who values quality!"
+    }
+  },
+  "process": {
+    "title": "How We Work",
+    "step1Title": "Analysis and Audit",
+    "step1Desc": "We dive into your business processes, identify bottlenecks and growth points for automation and AI implementation.",
+    "step2Title": "Architecture Design",
+    "step2Desc": "We create an interaction scheme for AI agents, integration with your current systems (CRM, ERP) and design business process automation architecture.",
+    "step3Title": "Development and Integration",
+    "step3Desc": "We develop applications, integrate AI agents into your business processes and set up automation. We create web and mobile applications, bots and platforms.",
+    "step4Title": "Launch and Support",
+    "step4Desc": "We deploy solutions, test with real users, train the team and take on technical support and monitoring."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about working with NoStack",
+    "q1": "How long does project development take?",
+    "a1": "Timelines depend on project complexity. A simple Telegram bot can be ready in 1-2 weeks, a complex AI system - from 1 to 3 months. After analyzing requirements, we provide an accurate timeline with development stages.",
+    "q2": "What technologies do you use?",
+    "a2": "We work with modern technology stack: Python for AI and backend, React/Next.js for web applications, React Native for mobile applications. We use OpenAI API, LangChain for AI solutions, Telegram Bot API for bots. All technologies are selected for the specific project.",
+    "q3": "Do you provide technical support after launch?",
+    "a3": "Yes, we offer various technical support packages: from basic monitoring to full 24/7 support. Support includes bug fixes, updates, optimization and consultations on system development.",
+    "q4": "Can AI solutions be integrated with existing systems (CRM, ERP)?",
+    "a4": "Absolutely! We specialize in integrating AI agents with popular CRM (AmoCRM, Bitrix24, Salesforce) and ERP systems. Integration happens through API, allowing you to keep your current infrastructure and add AI capabilities.",
+    "q5": "How does the payment process work?",
+    "a5": "Payment is made in stages: 30% prepayment at project start, 40% after delivery of main features, 30% after full completion and testing. For long-term projects, monthly payment is possible. All conditions are fixed in the contract."
+  },
+  "contact": {
+    "title": "Ready to Discuss Your Project?",
+    "subtitle": "Leave a request, and our engineers will contact you within 2 hours.",
+    "name": "Name",
+    "namePlaceholder": "John",
+    "contact": "Telegram / Phone",
+    "contactPlaceholder": "@username",
+    "solutionType": "Solution Type",
+    "solutionOptions": {
+      "ai": "AI Assistant",
+      "telegram": "Telegram Bot",
+      "web": "Web Platform",
+      "complex": "Complex Automation"
+    },
+    "projectDesc": "About Project",
+    "projectPlaceholder": "Brief description of your task...",
+    "submit": "Send Request",
+    "success": "Thank you! We will contact you soon."
+  },
+  "footer": {
+    "description": "We build smart business architecture where technology works for people.",
+    "copyright": "© 2026 NOSTACK.UZ. All rights reserved."
+  }
+}

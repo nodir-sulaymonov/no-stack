@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "solutions": "Yechimlar",
+    "portfolio": "Portfolio",
+    "process": "Jarayon",
+    "faq": "FAQ",
+    "contacts": "Kontaktlar",
+    "contact": "Bog'lanish"
+  },
+  "hero": {
+    "badge": "AI AVTOMATLASHTIRISH LIDERLARI 2026",
+    "title": "Intellekt,",
+    "titleHighlight": "sizning biznesingizni",
+    "titleEnd": "quruvchi.",
+    "description": "Bizning missiyamiz - bizneslarni avtomatlashtirish va rutinani kamaytiradigan va strategik afzallik beradigan raqamli yechimlarni joriy etish. Allaqachon 50+ kompaniya o'zlarining kelajagini ishlab chiqishni bizga ishonib topshirdi.",
+    "ctaPrimary": "Loyihani boshlash",
+    "ctaSecondary": "Ishlarni ko'rish",
+    "statsGrowth": "Samaradorlik o'sishi"
+  },
+  "stats": {
+    "title": "Nima uchun NoStack tanlanadi?",
+    "quote": "Biz shunchaki kod yozmaymiz, biz sizning kompaniyangiz uchun raqamli miya yaratamiz, inson resurslarini ijodkorlik uchun ozod qilamiz.",
+    "projects": "Yakunlangan loyihalar",
+    "timeSavings": "Vaqt tejash",
+    "support": "AI qo'llab-quvvatlash",
+    "hallucinations": "Gallyutsinatsiyalar (RAG)"
+  },
+  "services": {
+    "aiTitle": "AI yordamchilar",
+    "aiDesc": "Jarayonlarni avtomatlashtirish uchun AI yordamchilarini ishlab chiqish va joriy etish. Biz sizning ma'lumotlaringiz asosida muloqotni avtomatlashtirish, xodimlarni o'qitish va mijozlarni qo'llab-quvvatlash uchun maxsus intellektual yordamchilar yaratamiz.",
+    "aiFeatures": {
+      "docAnalysis": "Hujjatlarni tahlil qilish",
+      "crmIntegration": "CRM bilan integratsiya",
+      "businessAutomation": "AI biznes avtomatlashtirish",
+      "crmErp": "CRM/ERP tizimlarini joriy etish"
+    },
+    "telegramTitle": "Telegram botlar",
+    "telegramDesc": "Mijozlarni qo'llab-quvvatlash, buyurtmalarni avtomatlashtirish va bildirishnomalar uchun botlar. Telegram ichida murakkab ekotizmalarni ishlab chiqish: sotish uchun Mini Apps (TWA) dan logistika botlari va vazifalarni boshqarishgacha.",
+    "telegramFeatures": {
+      "miniApps": "Mini Apps (TWA)",
+      "bots": "Avtomatlashtirish botlari",
+      "payments": "To'lovlarni qabul qilish",
+      "accounts": "Shaxsiy kabinetlar",
+      "integration": "Tashqi tizimlar bilan integratsiya"
+    },
+    "webTitle": "Veb-platformalar",
+    "webDesc": "Natijaga e'tibor qaratgan holda zamonaviy veb va mobil ilovalar. Biz zamonaviy dizayn bilan moslashuvchan veb-servislarni loyihalashtiramiz va ishga tushiramiz, ularni kengaytirish va yuklamalar uchun tayyorlaymiz.",
+    "webFeatures": {
+      "landing": "Landing sahifalar",
+      "businessCard": "Vizitka sayt",
+      "multiPage": "Ko'p sahifali saytlar",
+      "dashboards": "Dashboardlar",
+      "saas": "SaaS yechimlar"
+    },
+    "mobileTitle": "Mobil ilovalar",
+    "mobileDesc": "iOS va Android uchun mahalliy va kross-platforma mobil ilovalarni ishlab chiqish. Biz zamonaviy dizayn va yuqori ishlash bilan o'yinlar va biznes ilovalarini yaratamiz.",
+    "mobileFeatures": {
+      "ios": "iOS ilovalar",
+      "android": "Android ilovalar",
+      "games": "Mobil o'yinlar",
+      "crossPlatform": "Kross-platforma ishlab chiqish",
+      "publishing": "App Store va Google Play'ga nashr qilish"
+    }
+  },
+  "portfolio": {
+    "title": "Bizning portfolio",
+    "aiAgent": "AI Agent",
+    "aiProjectTitle": "EdTech yordamchisi",
+    "aiProjectDesc": "500+ soatlik video ma'ruzalar asosida talabalarga javob berishni avtomatlashtirish.",
+    "telegramTWA": "Telegram TWA",
+    "telegramProjectTitle": "Bron qilish tizimi",
+    "telegramProjectDesc": "Go'zallik salonlari tarmog'i uchun Telegram ichida to'liq bron qilish xizmati.",
+    "enterpriseWeb": "Enterprise Web",
+    "webProjectTitle": "Mubert — sun'iy intellekt tomonidan yaratilgan musiqa",
+    "webProjectDesc": "Sun'iy intellekt yordamida real vaqt rejimida fon musiqasini yaratish uchun aqlli platforma"
+  },
+  "testimonials": {
+    "title": "Mijozlarimizning sharhlari",
+    "subtitle": "50 dan ortiq kompaniya allaqachon biznes jarayonlarini avtomatlashtirishni bizga ishonib topshirdi",
+    "testimonial1": {
+      "name": "Aleksandr Petrov",
+      "role": "Bosh direktor, TechStart",
+      "content": "NoStack bizning biznes jarayonlarimizni to'liq avtomatlashtirdi. Vaqt tejash 60% dan oshdi va ish sifati bir necha marta oshdi. Eng yuqori darajadagi mutaxassislar jamoasi!"
+    },
+    "testimonial2": {
+      "name": "Mariya Ivanova",
+      "role": "Rivojlanish direktori, EdTech Solutions",
+      "content": "NoStack tomonidan ishlab chiqilgan AI yordamchisi barcha kutganlarni oshib ketdi. Bizning talabalarimiz 24/7 darhol javob oladi. Joriy etish tez va og'riqsiz bo'ldi."
+    },
+    "testimonial3": {
+      "name": "Dmitriy Sidorov",
+      "role": "Asoschisi, BeautyNetwork",
+      "content": "Bron qilish uchun Telegram Mini App biznesimizni o'zgartirdi. Mijozlar qulaylikdan hayratda, biz esa avtomatlashtirishdan. Bronlar soni 200% ga oshdi!"
+    },
+    "testimonial4": {
+      "name": "Yelena Kozlova",
+      "role": "Bosh texnologiya direktori, FinanceFlow",
+      "content": "NoStack tomonidan yaratilgan veb-platforma mukammal ishlaydi. Zamonaviy dizayn, tez yuklanish, a'lo miqyosda kengaytirish. Sifatni qadrlaydigan hamma uchun tavsiya qilaman!"
+    }
+  },
+  "process": {
+    "title": "Biz qanday ishlaymiz",
+    "step1Title": "Tahlil va audit",
+    "step1Desc": "Biz sizning biznes jarayonlaringizga chuqur kirib boramiz, avtomatlashtirish va AI yechimlarini joriy etish uchun 'tor joylar' va o'sish nuqtalarini topamiz.",
+    "step2Title": "Arxitektura loyihalash",
+    "step2Desc": "Biz AI agentlarining o'zaro ta'siri sxemasini, sizning joriy tizimlaringiz (CRM, ERP) bilan integratsiyani yaratamiz va biznes jarayonlarini avtomatlashtirish arxitekturasini loyihalaymiz.",
+    "step3Title": "Ishlab chiqish va integratsiya",
+    "step3Desc": "Biz ilovalarni ishlab chiqamiz, AI agentlarini biznes jarayonlaringizga integratsiya qilamiz va avtomatlashtirishni sozlaymiz. Biz veb va mobil ilovalar, botlar va platformalar yaratamiz.",
+    "step4Title": "Ishga tushirish va qo'llab-quvvatlash",
+    "step4Desc": "Biz yechimlarni joylashtiramiz, haqiqiy foydalanuvchilar bilan sinab ko'ramiz, jamoani o'qitamiz va texnik qo'llab-quvvatlash va monitoringni o'z zimamizga olamiz."
+  },
+  "faq": {
+    "title": "Tez-tez so'raladigan savollar",
+    "subtitle": "NoStack bilan ishlash haqida bilishingiz kerak bo'lgan hamma narsa",
+    "q1": "Loyiha ishlab chiqish qancha vaqt oladi?",
+    "a1": "Muddatlar loyihaning murakkabligiga bog'liq. Oddiy Telegram bot 1-2 hafta ichida tayyor bo'lishi mumkin, murakkab AI tizimi - 1 dan 3 oygacha. Talablar tahlil qilingandan so'ng, biz ishlab chiqish bosqichlari bilan aniq vaqt jadvalini taqdim etamiz.",
+    "q2": "Qanday texnologiyalardan foydalanasiz?",
+    "a2": "Biz zamonaviy texnologik stack bilan ishlaymiz: AI va backend uchun Python, veb ilovalar uchun React/Next.js, mobil ilovalar uchun React Native. Biz AI yechimlari uchun OpenAI API, LangChain, botlar uchun Telegram Bot API dan foydalanamiz. Barcha texnologiyalar aniq loyiha uchun tanlanadi.",
+    "q3": "Ishga tushirilgandan keyin texnik qo'llab-quvvatlashni ta'minlayapsizmi?",
+    "a3": "Ha, biz turli xil texnik qo'llab-quvvatlash paketlarini taklif qilamiz: asosiy monitoringdan to'liq 24/7 qo'llab-quvvatlashgacha. Qo'llab-quvvatlash xatolarni tuzatish, yangilanishlar, optimallashtirish va tizimni rivojlantirish bo'yicha maslahatlarni o'z ichiga oladi.",
+    "q4": "AI yechimlarini mavjud tizimlar (CRM, ERP) bilan integratsiya qilish mumkinmi?",
+    "a4": "Albatta! Biz AI agentlarini mashhur CRM (AmoCRM, Bitrix24, Salesforce) va ERP tizimlari bilan integratsiya qilishga ixtisoslashganmiz. Integratsiya API orqali amalga oshiriladi, bu sizga joriy infratuzilmani saqlash va AI imkoniyatlarini qo'shish imkonini beradi.",
+    "q5": "To'lov jarayoni qanday amalga oshiriladi?",
+    "a5": "To'lov bosqichma-bosqich amalga oshiriladi: loyihaning boshlanishida 30% oldindan to'lov, asosiy funksiyalarni topshirgandan keyin 40%, to'liq yakunlanish va sinovdan keyin 30%. Uzoq muddatli loyihalar uchun oylik to'lov mumkin. Barcha shartlar shartnomada belgilanadi."
+  },
+  "contact": {
+    "title": "Loyihani muhokama qilishga tayyormisiz?",
+    "subtitle": "So'rov qoldiring, muhandislarimiz 2 soat ichida siz bilan bog'lanadi.",
+    "name": "Ism",
+    "namePlaceholder": "Ism",
+    "contact": "Telegram / Telefon",
+    "contactPlaceholder": "@username",
+    "solutionType": "Yechim turi",
+    "solutionOptions": {
+      "ai": "AI yordamchi",
+      "telegram": "Telegram bot",
+      "web": "Veb-platforma",
+      "complex": "Kompleks avtomatlashtirish"
+    },
+    "projectDesc": "Loyiha haqida",
+    "projectPlaceholder": "Vazifangizning qisqa tavsifi...",
+    "submit": "So'rov yuborish",
+    "success": "Rahmat! Tez orada siz bilan bog'lanamiz."
+  },
+  "footer": {
+    "description": "Biz aqlli biznes arxitekturasini quramiz, bu erda texnologiyalar odamlar uchun ishlaydi.",
+    "copyright": "© 2026 NOSTACK.UZ. Barcha huquqlar himoyalangan."
+  }
+}
