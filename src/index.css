@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
 
 @tailwind base;
@@ -9,50 +9,75 @@
     html {
         @apply scroll-smooth;
     }
-    
+
     body {
-        @apply bg-gradient-to-b from-darkBg via-slate-950 to-darkBg text-gray-100 transition-colors duration-700;
-    }
-    
-    .gradient-text-navbar {
-        background: linear-gradient(90deg, #007AFF, #6366f1);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
+        @apply bg-slate-50 text-body antialiased;
+        background-image:
+            radial-gradient(1200px 600px at 80% -10%, rgba(124, 58, 237, 0.10), transparent 60%),
+            radial-gradient(1000px 500px at 0% 10%, rgba(37, 99, 235, 0.10), transparent 55%);
+        background-attachment: fixed;
     }
 }
 
 @layer utilities {
     .gradient-text {
-        background: linear-gradient(90deg, #007AFF, #6366f1, #a855f7);
+        background: linear-gradient(100deg, #2563eb, #7c3aed, #ec4899);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
     }
-    
+
+    /* Плавное появление при скролле */
     .reveal {
         opacity: 0;
         transform: translateY(40px);
         transition: all 1s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    
+
     .reveal.active {
         opacity: 1;
         transform: translateY(0);
     }
-    
+
+    /* Светлая «стеклянная» карточка */
     .glass-card {
-        background: rgba(255, 255, 255, 0.05);
+        background: rgba(255, 255, 255, 0.7);
         backdrop-filter: blur(20px);
-        border: 1px solid rgba(255, 255, 255, 0.15);
-        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 20px 50px -20px rgba(37, 99, 235, 0.25);
     }
-    
-    .tech-grid {
-        background-size: 40px 40px;
-        background-image: radial-gradient(circle, rgba(99, 102, 241, 0.1) 1px, transparent 1px);
+
+    /* Мягкая белая карточка */
+    .soft-card {
+        background: #ffffff;
+        border: 1px solid rgba(226, 232, 240, 0.9);
+        box-shadow: 0 10px 40px -15px rgba(15, 23, 42, 0.12);
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
     }
-    
+
+    .soft-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 30px 60px -20px rgba(37, 99, 235, 0.25);
+        border-color: rgba(191, 219, 254, 0.9);
+    }
+
+    /* Точечная сетка (очень светлая) */
+    .dot-grid {
+        background-size: 32px 32px;
+        background-image: radial-gradient(circle, rgba(99, 102, 241, 0.12) 1px, transparent 1px);
+    }
+
+    /* Цветные размытые «пятна» на фоне */
+    .blob {
+        position: absolute;
+        border-radius: 9999px;
+        filter: blur(70px);
+        opacity: 0.5;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    /* Вертикальная линия для шагов процесса */
     .step-line::before {
         content: '';
         position: absolute;
@@ -60,14 +85,80 @@
         top: 0;
         bottom: 0;
         width: 2px;
-        background: linear-gradient(to bottom, #007AFF, rgba(99, 102, 241, 0.3), transparent);
+        background: linear-gradient(to bottom, #2563eb, rgba(124, 58, 237, 0.4), transparent);
     }
-    
-    .card-glow {
-        box-shadow: 0 0 20px rgba(0, 122, 255, 0.1), 0 0 40px rgba(99, 102, 241, 0.05);
+
+    /* Бегущая строка */
+    @keyframes marquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
     }
-    
-    .card-glow:hover {
-        box-shadow: 0 0 30px rgba(0, 122, 255, 0.2), 0 0 60px rgba(99, 102, 241, 0.1);
+
+    .animate-marquee {
+        animation: marquee var(--dur, 30s) linear infinite;
+    }
+
+    .marquee-pause:hover .animate-marquee {
+        animation-play-state: paused;
+    }
+
+    /* Плавное затухание краёв (для marquee) */
+    .mask-fade-x {
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+        mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    }
+
+    /* Анимированный градиентный текст */
+    .gradient-text-anim {
+        background: linear-gradient(100deg, #2563eb, #7c3aed, #ec4899, #2563eb);
+        background-size: 300% 100%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: gradient-move 6s ease infinite;
+    }
+
+    @keyframes gradient-move {
+        0%, 100% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+    }
+
+    /* Тонкая рамка-градиент для bento-плиток */
+    .bento-ring {
+        position: relative;
+    }
+    .bento-ring::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        padding: 1px;
+        background: linear-gradient(135deg, rgba(37,99,235,0.35), rgba(124,58,237,0.15), rgba(236,72,153,0.25));
+        -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        opacity: 0;
+        transition: opacity 0.35s ease;
+        pointer-events: none;
+    }
+    .bento-ring:hover::after {
+        opacity: 1;
+    }
+
+    /* Поток «цепи» в процессе */
+    @keyframes chain-flow {
+        to { stroke-dashoffset: -100; }
+    }
+    .chain-flow {
+        stroke-dasharray: 5 5;
+        animation: chain-flow 6s linear infinite;
+    }
+
+    .typing-dot {
+        animation: typing 1.4s ease-in-out infinite;
+    }
+    @keyframes typing {
+        0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+        30% { transform: translateY(-4px); opacity: 1; }
     }
 }

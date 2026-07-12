@@ -3,7 +3,6 @@
     "solutions": "Solutions",
     "portfolio": "Portfolio",
     "process": "Process",
-    "faq": "FAQ",
     "contacts": "Contacts",
     "contact": "Contact"
   },
@@ -15,7 +14,18 @@
     "description": "Our mission is to automate businesses and implement digital solutions that reduce routine and provide strategic advantage. Already 50+ companies have trusted us with developing their future.",
     "ctaPrimary": "Start Project",
     "ctaSecondary": "View Works",
-    "statsGrowth": "Efficiency Growth"
+    "statsGrowth": "Efficiency Growth",
+    "rotating": [
+      "that builds",
+      "that scales",
+      "that automates"
+    ],
+    "ratingLabel": "Average rating",
+    "chatUser": "Automate lead processing",
+    "chatBot": "Done! AI agent is live 🚀",
+    "chatUser2": "How much time will we save?",
+    "chatBot2": "Up to 70% of routine tasks 📊",
+    "chatResult": "Task completed"
   },
   "stats": {
     "title": "Why Choose NoStack?",
@@ -60,7 +70,9 @@
       "games": "Mobile Games",
       "crossPlatform": "Cross-platform Development",
       "publishing": "Publishing to App Store and Google Play"
-    }
+    },
+    "badge": "What we do",
+    "heading": "Solutions tailored to your goals"
   },
   "portfolio": {
     "title": "Our Portfolio",
@@ -72,7 +84,12 @@
     "telegramProjectDesc": "Full booking service within Telegram for a beauty salon network.",
     "enterpriseWeb": "Enterprise Web",
     "webProjectTitle": "Mubert — AI-generated music",
-    "webProjectDesc": "An intelligent platform for generating background music in real time using artificial intelligence"
+    "webProjectDesc": "An intelligent platform for generating background music in real time using artificial intelligence",
+    "badge": "Our work",
+    "view": "View project",
+    "flexoboCat": "Logistics · Telegram",
+    "flexoboTitle": "Flexobo",
+    "flexoboDesc": "Telegram bot and platform for freight management: orders, carriers and tracking in one place."
   },
   "testimonials": {
     "title": "Client Testimonials",
@@ -96,7 +113,8 @@
       "name": "Elena Kozlova",
       "role": "CTO, FinanceFlow",
       "content": "The web platform created by NoStack works perfectly. Modern design, fast loading, excellent scalability. I recommend it to everyone who values quality!"
-    }
+    },
+    "badge": "Reviews"
   },
   "process": {
     "title": "How We Work",
@@ -107,21 +125,8 @@
     "step3Title": "Development and Integration",
     "step3Desc": "We develop applications, integrate AI agents into your business processes and set up automation. We create web and mobile applications, bots and platforms.",
     "step4Title": "Launch and Support",
-    "step4Desc": "We deploy solutions, test with real users, train the team and take on technical support and monitoring."
-  },
-  "faq": {
-    "title": "Frequently Asked Questions",
-    "subtitle": "Everything you need to know about working with NoStack",
-    "q1": "How long does project development take?",
-    "a1": "Timelines depend on project complexity. A simple Telegram bot can be ready in 1-2 weeks, a complex AI system - from 1 to 3 months. After analyzing requirements, we provide an accurate timeline with development stages.",
-    "q2": "What technologies do you use?",
-    "a2": "We work with modern technology stack: Python for AI and backend, React/Next.js for web applications, React Native for mobile applications. We use OpenAI API, LangChain for AI solutions, Telegram Bot API for bots. All technologies are selected for the specific project.",
-    "q3": "Do you provide technical support after launch?",
-    "a3": "Yes, we offer various technical support packages: from basic monitoring to full 24/7 support. Support includes bug fixes, updates, optimization and consultations on system development.",
-    "q4": "Can AI solutions be integrated with existing systems (CRM, ERP)?",
-    "a4": "Absolutely! We specialize in integrating AI agents with popular CRM (AmoCRM, Bitrix24, Salesforce) and ERP systems. Integration happens through API, allowing you to keep your current infrastructure and add AI capabilities.",
-    "q5": "How does the payment process work?",
-    "a5": "Payment is made in stages: 30% prepayment at project start, 40% after delivery of main features, 30% after full completion and testing. For long-term projects, monthly payment is possible. All conditions are fixed in the contract."
+    "step4Desc": "We deploy solutions, test with real users, train the team and take on technical support and monitoring.",
+    "badge": "Process"
   },
   "contact": {
     "title": "Ready to Discuss Your Project?",
@@ -140,10 +145,23 @@
     "projectDesc": "About Project",
     "projectPlaceholder": "Brief description of your task...",
     "submit": "Send Request",
-    "success": "Thank you! We will contact you soon."
+    "success": "Thank you! We will contact you soon.",
+    "officeLabel": "Our office",
+    "badge": "Contacts"
   },
   "footer": {
     "description": "We build smart business architecture where technology works for people.",
-    "copyright": "© 2026 NOSTACK.UZ. All rights reserved."
+    "copyright": "© 2026 NOSTACK.UZ. All rights reserved.",
+    "navTitle": "Navigation",
+    "contactsTitle": "Contacts",
+    "hours": "Mon–Fri, 9:00–18:00"
+  },
+  "techstack": {
+    "label": "Technologies we use"
+  },
+  "cta": {
+    "title": "Ready to take your business further?",
+    "subtitle": "Let's discuss your project and propose a solution today.",
+    "button": "Start a project"
   }
 }

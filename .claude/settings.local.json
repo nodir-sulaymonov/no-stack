@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp src/assets/hero.png /tmp/test_webp_src.png)",
+      "Bash(sips -s format webp /tmp/test_webp_src.png --out /tmp/test_out.webp)",
+      "Read(//tmp/**)"
+    ]
+  }
+}

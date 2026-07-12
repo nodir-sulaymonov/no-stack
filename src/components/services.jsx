@@ -1,32 +1,9 @@
-import React, { useEffect, useRef } from "react";
+import React from "react";
 import { useTranslation } from "react-i18next";
+import { Reveal, Stagger, StaggerItem } from "./ui/motion";
 
 const Services = () => {
     const { t } = useTranslation();
-    const revealRef = useRef(null);
-
-    useEffect(() => {
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                    }
-                });
-            },
-            { threshold: 0.1 }
-        );
-
-        if (revealRef.current) {
-            observer.observe(revealRef.current);
-        }
-
-        return () => {
-            if (revealRef.current) {
-                observer.unobserve(revealRef.current);
-            }
-        };
-    }, []);
 
     const services = [
         {
@@ -39,9 +16,7 @@ const Services = () => {
                 t('services.aiFeatures.businessAutomation'),
                 t('services.aiFeatures.crmErp')
             ],
-            iconBg: 'bg-primary/10',
-            iconText: 'text-primary',
-            checkColor: 'text-primary'
+            iconBg: 'bg-blue-100', iconText: 'text-blue-600', check: 'text-blue-600', tint: 'from-blue-50/70'
         },
         {
             icon: 'rocket_launch',
@@ -51,12 +26,9 @@ const Services = () => {
                 t('services.telegramFeatures.miniApps'),
                 t('services.telegramFeatures.bots'),
                 t('services.telegramFeatures.payments'),
-                t('services.telegramFeatures.accounts'),
-                t('services.telegramFeatures.integration')
+                t('services.telegramFeatures.accounts')
             ],
-            iconBg: 'bg-secondary/10',
-            iconText: 'text-secondary',
-            checkColor: 'text-secondary'
+            iconBg: 'bg-violet-100', iconText: 'text-violet-600', check: 'text-violet-600', tint: 'from-violet-50/70'
         },
         {
             icon: 'devices',
@@ -64,14 +36,11 @@ const Services = () => {
             desc: t('services.webDesc'),
             features: [
                 t('services.webFeatures.landing'),
-                t('services.webFeatures.businessCard'),
                 t('services.webFeatures.multiPage'),
                 t('services.webFeatures.dashboards'),
                 t('services.webFeatures.saas')
             ],
-            iconBg: 'bg-white/5',
-            iconText: 'text-white',
-            checkColor: 'text-white'
+            iconBg: 'bg-pink-100', iconText: 'text-pink-600', check: 'text-pink-600', tint: 'from-pink-50/70'
         },
         {
             icon: 'smartphone',
@@ -81,41 +50,44 @@ const Services = () => {
                 t('services.mobileFeatures.ios'),
                 t('services.mobileFeatures.android'),
                 t('services.mobileFeatures.games'),
-                t('services.mobileFeatures.crossPlatform'),
-                t('services.mobileFeatures.publishing')
+                t('services.mobileFeatures.crossPlatform')
             ],
-            iconBg: 'bg-purple-500/10',
-            iconText: 'text-purple-500',
-            checkColor: 'text-purple-500'
+            iconBg: 'bg-emerald-100', iconText: 'text-emerald-600', check: 'text-emerald-600', tint: 'from-emerald-50/70'
         }
     ];
 
     return (
-        <section id="solutions" className="py-32 max-w-7xl mx-auto px-6 bg-gradient-to-b from-darkBg via-slate-900/30 to-darkBg reveal" ref={revealRef} name="сервисы">
-            <div className="grid lg:grid-cols-2 gap-8">
-                {services.map((service, index) => (
-                    <div
-                        key={index}
-                        className="group relative overflow-hidden p-10 bg-gradient-to-br from-darkCard via-slate-900/50 to-darkCard rounded-[48px] border border-white/10 card-glow transition-all hover:border-primary/30 hover:shadow-2xl hover:shadow-primary/20"
-                    >
-                        <div className={`size-16 ${service.iconBg === 'bg-slate-100 dark:bg-white/5' ? 'bg-white/5' : service.iconBg} ${service.iconText === 'text-slate-900 dark:text-white' ? 'text-white' : service.iconText} rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform`}>
-                            <span className="material-symbols-outlined text-4xl font-bold">{service.icon}</span>
+        <section id="solutions" className="py-12 md:py-16 max-w-7xl mx-auto px-6" name="сервисы">
+            <Reveal className="mb-10 text-center max-w-2xl mx-auto">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm text-primary text-xs font-bold uppercase tracking-widest mb-5">{t('services.badge')}</span>
+                <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-ink">{t('services.heading')}</h2>
+            </Reveal>
+
+            <Stagger className="grid md:grid-cols-2 gap-6">
+                {services.map((s, i) => (
+                    <StaggerItem key={i} className="h-full">
+                        <div className={`bento-ring group h-full flex flex-col rounded-[28px] soft-card p-8 bg-gradient-to-br ${s.tint} to-white`}>
+                            <div className="flex items-start gap-5 mb-5">
+                                <div className={`size-14 flex-shrink-0 ${s.iconBg} ${s.iconText} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform`}>
+                                    <span className="material-symbols-outlined text-3xl">{s.icon}</span>
+                                </div>
+                                <div>
+                                    <h3 className="text-2xl font-bold text-ink mb-2">{s.title}</h3>
+                                    <p className="text-body leading-relaxed text-[15px]">{s.desc}</p>
+                                </div>
+                            </div>
+                            <ul className="mt-auto pt-5 border-t border-slate-100 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm font-semibold text-slate-600">
+                                {s.features.map((f, idx) => (
+                                    <li key={idx} className="flex items-center gap-2.5">
+                                        <span className={`material-symbols-outlined text-lg ${s.check}`}>check_circle</span>
+                                        {f}
+                                    </li>
+                                ))}
+                            </ul>
                         </div>
-                        <h3 className="text-2xl font-bold mb-4 text-white">{service.title}</h3>
-                        <p className="text-gray-400 mb-8 leading-relaxed">
-                            {service.desc}
-                        </p>
-                        <ul className="space-y-3 text-sm font-semibold opacity-70 text-gray-300">
-                            {service.features.map((feature, idx) => (
-                                <li key={idx} className="flex items-center gap-2">
-                                    <span className={`material-symbols-outlined text-xs ${service.checkColor === 'text-slate-900 dark:text-white' ? 'text-white' : service.checkColor}`}>done</span>
-                                    {feature}
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
+                    </StaggerItem>
                 ))}
-            </div>
+            </Stagger>
         </section>
     );
 };

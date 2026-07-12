@@ -33,7 +33,7 @@ const ScrollButton = () => {
         <div className='fixed right-8 bottom-10 z-50'>
             <button
                 onClick={scrollToTop}
-                className="size-14 rounded-full bg-primary hover:bg-blue-600 text-white flex items-center justify-center transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:scale-110 group"
+                className="size-14 rounded-2xl bg-gradient-to-br from-primary to-secondary text-white flex items-center justify-center transition-all shadow-xl shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-1 group"
                 aria-label="Scroll to top"
             >
                 <span className="material-symbols-outlined text-2xl group-hover:-translate-y-1 transition-transform">
